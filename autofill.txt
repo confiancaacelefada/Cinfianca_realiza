@@ -111,4 +111,4 @@
 "usage_timestamp": [13365038269000000]
 "name": "url",
 "value": "https://wa.me/5591982749856?text=Ol%C3%A1%20Vanessa,%20estou%20interessado%20em%20marcar%20uma%20hora%20com%20voc%C3%AA%20%F0%9F%98%8B%F0%9F%94%A5"
-},
+}
