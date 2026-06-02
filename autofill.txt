@@ -1,4 +1,4 @@
-"usage_timestamp": [
+"usage_timestamp": 
 	13365015826000000,
 	13365029257000000],
 "name": "register-input-phone",
