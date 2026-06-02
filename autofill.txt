@@ -1,0 +1,114 @@
+"usage_timestamp": [
+	13365015826000000,
+	13365029257000000],
+"name": "register-input-phone",
+"value": "+91 98457-5133"
+},
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-sexoanalcompreservativo",
+"value": "150,00"
+}, {
+"usage_timestamp": [13365038209000000]
+"name": "numeroCompleto",
+"value": "91982749856"
+},
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-duplapenetracao",
+"value": "150,00
+{
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-chuvamarrom",
+"value": "150,00"
+}, {
+"name": "login",
+"value": "safadagatinha494@gmail.com"
+}, {
+"usage_timestamp": [13365035187000000]
+"name": "url",
+"value": "https://t.me/Vanessanifetinhabot"
+}, {
+"usage_timestamp": [13365038209000000]
+"name": "mensagem",
+"value": "Olá Vanessa, estou interessado em marcar uma hora com você 😋🔥"
+}, {
+"usage_timestamp": [13395945019000000]
+"name": "fullName",
+"value": "maria gabryella "
+},
+"name": "telefone",
+"value": "91984575133"
+{
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-sexovirtual",
+"value": "500,00"
+},
+"name": "email",
+"value": "mgabryella001@gmail.com"
+},
+"name": "username",
+"value": "g.gom3s"
+}, {
+"usage_timestamp": [13387401657000000]
+"name": "identifier",
+"value": "mgabryella001@gmail.com"
+},
+"name": "cpfPix",
+"value": "065.229.792-76"
+}, {
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-chuvadourada",
+"value": "150,00"
+{
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-usoderoupasdefantasia/uniformes",
+"value": "200,00"
+}, {
+"usage_timestamp": [13365606847000000]
+"name": "nome",
+"value": "Vanessamiranda"
+}, {
+"usage_timestamp": [13362780869000000]
+"name": "phone",
+"value": "(91) 98457-5133"
+{
+"usage_timestamp": [13363730834000000]
+"name": "status-phase-edit-profile",
+"value": "Solteira, nifeta, baixinha e novinha"
+}, {
+"usage_timestamp": [13362781006000000]
+"name": "identification_number",
+"value": "06522979276"
+}, {
+"usage_timestamp": [13362781006000000]
+"name": "identification_number",
+"value": "06522979276"
+}, {
+"usage_timestamp": [13363729028000000]
+"name": "input-additional-tax-masturbacao",
+"value": "150,00"
+}, {
+"usage_timestamp": [13365035160000000]
+"name": "username",
+"value": "vanessamiranda2004"
+}, {
+"usage_timestamp": [13364970985000000]
+"name": "professional-name-edit-profile",
+"value": "Vanessa Miranda "
+},
+"name": "holderCard",
+"value": "MARIA GABRYELLA GOMES CANUTO"
+"name": "document",
+"value": "065.229.792-76"
+}, {
+"usage_timestamp": [13364971255000000]
+"name": "status-phase-edit-profile",
+"value": "Nifetinha, baixinha e novinha"
+} {
+"usage_timestamp": [13362780869000000]
+"name": "name",
+"value": "Maria gabryella gomes canuto"
+}, {
+"usage_timestamp": [13365038269000000]
+"name": "url",
+"value": "https://wa.me/5591982749856?text=Ol%C3%A1%20Vanessa,%20estou%20interessado%20em%20marcar%20uma%20hora%20com%20voc%C3%AA%20%F0%9F%98%8B%F0%9F%94%A5"
+},
